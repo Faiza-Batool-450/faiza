@@ -28,7 +28,7 @@ import NotificationAlert from './Components/Pages/NotificationAlert';
 import LinkPatientpage from './Components/Pages/LinkPatientPage';
 import LoggingPatient from './Components/Pages/LoggingPatient';
 import Resource from './Components/Pages/Resource';
- import ChatbotPage from './Components/Pages/ChatbotPage';
+ import Chatbot from './Components/Pages/Chatbot';
 //import SosPage from './Components/Pages/SosPage';
 
 // ✅ Corrected path for Location
@@ -106,7 +106,7 @@ const router = createBrowserRouter([
     path:"/chatbot",
     element:<div>
     <Navbar/>
-    <ChatbotPage/>
+    <Chatbot/>
     </div>
   },
   { path: "/task", element: <Task/>, children: [{ path: "taasklist", element: <TaaskList/> }] },
